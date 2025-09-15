@@ -7,14 +7,14 @@ export const Login = ({ setLogin }) => {
   const [pwd, setpwd] = React.useState('');
 
   const payload = {
-    email: email,
+    username: email,
     password: pwd
   }
 
   const handleLogin = async (e) => {
     e.preventDefault();
     try {
-      const response = await axios.post('https://lightcyan-rabbit-195320.hostingersite.com/login', payload);
+      const response = await axios.post('https://sosaisfivezero.com/#/admin', payload);
       console.log(response);
     } catch (error) {
       console.error(error)
@@ -34,7 +34,7 @@ export const Login = ({ setLogin }) => {
 
             <div className='md:col-span-2'>
               <Label htmlFor='email' title='Email' />
-              <input type="email" name='email' value={email} onChange={(e)=> setEmail(e.target.value)} className='block w-full rounded-md border-0 bg-white/5 py-1.5 text-white shadow-sm ring-1 outline-none ring-inset ring-white/10 focus:ring-2 focus:ring-indigo-500 sm:text-sm sm:leading-6 px-4 mt-2' />
+              <input  value={email} onChange={(e)=> setEmail(e.target.value)} className='block w-full rounded-md border-0 bg-white/5 py-1.5 text-white shadow-sm ring-1 outline-none ring-inset ring-white/10 focus:ring-2 focus:ring-indigo-500 sm:text-sm sm:leading-6 px-4 mt-2' />
             </div>
 
             <div className='md:col-span-2'>
